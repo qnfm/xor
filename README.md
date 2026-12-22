@@ -9,22 +9,8 @@ This program performs a bitwise XOR operation on the contents of two files using
 
 ## Installation
 
-1. Clone the repository to your local machine:
-
 ```bash
-git clone https://github.com/qnfm/xor.git
-```
-
-2. Navigate to the cloned repository:
-
-```bash
-cd xor
-```
-
-3. Compile the program:
-
-```bash
-go build -o xor
+go install github.com/qnfm/xor@latest
 ```
 
 ## Usage
